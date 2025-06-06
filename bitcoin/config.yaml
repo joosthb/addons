@@ -1,9 +1,9 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-config
-name: Example add-on
+name: Bitcoin core add-on
 version: "1.2.0"
-slug: example
-description: Example add-on
-url: "https://github.com/home-assistant/addons-example/tree/main/example"
+slug: bitcoin-core
+description: Bitcoin core add-on to run a bitcoin node 
+url: "https://github.com/joosthb/addons/tree/main/bitcoin"
 arch:
   - armhf
   - armv7
